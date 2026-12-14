@@ -40,19 +40,19 @@ Cada decisão abaixo nasce de uma dessas linhas.
 ## Visão geral
 
 ```
- ┌────────────────────── Aparelho ──────────────────────┐
- │   App iOS (UI nativa)      App Android (UI nativa)   │
- │            └──────── domínio compartilhado ───────┘  │
- │                  dados locais primeiro               │
+ ┌────────────────────── Device ────────────────────────┐
+ │   iOS app (native UI)      Android app (native UI)   │
+ │            └──────── shared domain ───────────┘      │
+ │                   local data first                   │
  └───────────────────────────┬──────────────────────────┘
-                             │  identidade assinada
+                             │  signed identity
                     ┌────────▼────────┐
-                    │ Backend na borda │   fino, sem estado
-                    └───┬──────────┬───┘
+                    │  Edge backend   │   thin, stateless
+                    └───┬──────────┬──┘
                         │          │
               ┌─────────▼───┐  ┌───▼──────────────┐
-              │ Serviço de  │  │ Identidade e     │
-              │ IA (gateway)│  │ direito de acesso│
+              │  AI service │  │ Identity and     │
+              │  (gateway)  │  │ access rights    │
               └─────────────┘  └──────────────────┘
 ```
 
@@ -95,14 +95,14 @@ Uma regra que me ajudou: se uma responsabilidade pode viver no aparelho, ela viv
 Aqui está a parte que mais gente pergunta. A pessoa escreve, fala ou envia um documento, e o app organiza. O que muda tudo é **o caminho que o dado percorre**:
 
 ```
- entrada ──► tenta resolver sem IA ──► resolveu? ──► revisão ──► salva
-                      │ não
-                      ▼
-               gateway de IA ──► resposta estruturada ──► validação
-                                                              │
-                                              (inválida? volta com segurança)
-                                                              ▼
-                                                      revisão ──► salva
+ input ──► try to solve without AI ──► solved? ──► review ──► save
+                    │ no
+                    ▼
+             AI gateway ──► structured response ──► validation
+                                                        │
+                                       (invalid? falls back safely)
+                                                        ▼
+                                                 review ──► save
 ```
 
 Três princípios sustentam isso:

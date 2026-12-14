@@ -6,7 +6,7 @@ async function document(path){const source=await readFile(path,'utf8');const [,h
 const fences=body=>(body.match(/```[^\n]*\n[\s\S]*?```|~~~[^\n]*\n[\s\S]*?~~~/g)||[]).map(block=>block.split('\n').map(line=>line.trimEnd()).join('\n'));
 test('every archived article has a complete English counterpart with unchanged code examples',async()=>{
  const files=(await readdir('_posts')).filter(f=>/\.(md|markdown)$/.test(f)&&!f.endsWith('-en.md'));
- assert.equal(files.length,21);
+ assert.equal(files.length,22);
  for(const file of files){const original=await document('_posts/'+file),translated=await document('_posts/'+file.replace(/\.(md|markdown)$/,'-en.md'));
   assert.equal(original.meta.lang,'pt');assert.equal(translated.meta.lang,'en');
   assert.equal(original.meta.alternate,translated.meta.permalink);assert.equal(original.meta.alternate,'/en'+translated.meta.alternate);
