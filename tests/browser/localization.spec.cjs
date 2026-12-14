@@ -11,7 +11,7 @@ for(const [pt,en,title] of [['/','/en/','Software engineering'],['/card/','/en/c
 }
 test('English navigation and search stay in English, including article bodies',async({page})=>{
  await page.goto('/en/');await page.locator('.footer').getByRole('link',{name:'Blog',exact:false}).click();await expect(page).toHaveURL('/en/blog/');
- const index=await (await page.request.get('/en/search.json')).json();const ptIndex=await (await page.request.get('/search.json')).json();expect(index).toHaveLength(21);expect(ptIndex).toHaveLength(21);expect(index.every(post=>post.url.startsWith('/en/'))).toBe(true);expect(ptIndex.every(post=>!post.url.startsWith('/en/'))).toBe(true);
+ const index=await (await page.request.get('/en/search.json')).json();const ptIndex=await (await page.request.get('/search.json')).json();expect(index).toHaveLength(22);expect(ptIndex).toHaveLength(22);expect(index.every(post=>post.url.startsWith('/en/'))).toBe(true);expect(ptIndex.every(post=>!post.url.startsWith('/en/'))).toBe(true);
  await page.getByRole('textbox',{name:'Search articles…'}).fill('Building a Design System');const result=page.locator('#search-results a').first();await expect(result).toContainText('Building a Design System');await result.click();await expect(page.locator('article')).toContainText('Moving beyond a rigid initializer');await expect(page.locator('article')).not.toContainText('Como resolver esse init engessado');
  await page.getByRole('link',{name:'PT-BR',exact:true}).click();await expect(page.locator('article')).toContainText('Como resolver esse init engessado');
 });
