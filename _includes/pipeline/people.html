@@ -1,0 +1,7 @@
+{% assign p = site.data.positioning[page.lang] %}
+<section class="section pos-people" id="people">
+  <p class="eyebrow">{{ p.people.eyebrow }}</p>
+  <h2>{{ p.people.title }}</h2>
+  <p class="pos-lead">{{ p.people.text }}</p>
+  <a class="button" href="{{ t.testimonials_url | relative_url }}">{{ p.people.cta }} →</a>
+</section>

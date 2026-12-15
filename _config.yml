@@ -1,8 +1,8 @@
-title: Vinicius Carvalho — iOS Engineer
+title: Vinicius Carvalho — AI Engineer
 author: viniciuscarvalho
 email: me@viniciuscarvalho.dev
 description: > # this means to ignore newlines until "show_exerpts:"
-  iOS Engineer construindo apps e escrevendo sobre arquitetura, produto e carreira.
+  AI Engineer e Founder: produtos, fábrica de software com agentes e arquitetura.
 show_excerpts: true # set to true to show excerpts on the homepage
 
 # Minima date format
@@ -11,7 +11,7 @@ sass:
   sass_dir: _sass
 plainwhite:
   name: Vinicius Carvalho
-  tagline: iOS Engineer · Apps · Arquitetura · Produto
+  tagline: AI Engineer · Forward Deployed · Software Factory · Founder
   date_format: "%b %-d, %Y"
   sitemap: true # set to true to generate sitemap.xml content
   search: true # set to true to enable searchbar

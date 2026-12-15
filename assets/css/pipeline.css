@@ -29,3 +29,15 @@
 @media(prefers-reduced-motion:reduce){.arch-packet{display:none!important}}
 
 @media(max-width:700px){.arch-board{padding:0 16px}}
+
+/* Positioning sections: type and hairlines only, same language as the rest of the page. */
+.pos-lead{max-width:62ch;font-size:19px;line-height:1.6;color:var(--text)}.pos-note{max-width:62ch;color:var(--muted);font:12px/1.6 JetBrains,monospace;margin-top:18px}
+.pos-product-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:48px;align-items:end}.pos-actions{display:flex;flex-direction:column;gap:18px;align-items:flex-start}.pos-link{font:12px/1.6 JetBrains,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.pos-link:hover{color:var(--accent)}
+.pos-index{display:block;font:12px/1 JetBrains,monospace;color:var(--accent);letter-spacing:.08em}
+.pos-modes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}.pos-modes-grid article{padding:28px 28px 28px 0;border-right:1px solid var(--line)}.pos-modes-grid article+article{padding-left:28px}.pos-modes-grid article:last-child{border-right:0}.pos-modes-grid h3{margin:14px 0 6px;font-size:24px}.pos-mode-lead{color:var(--text);margin:0 0 16px}.pos-modes-grid ul,.pos-two ul{list-style:none;padding:0;margin:0}.pos-modes-grid li,.pos-two li{padding:10px 0;border-top:1px solid var(--line);color:var(--muted);line-height:1.5}
+.pos-sub{margin:48px 0 14px;font:12px/1.4 JetBrains,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:500}
+.pos-line{list-style:none;padding:0;margin:0}.pos-line li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:18px 0;border-top:1px solid var(--line)}.pos-line strong{font-size:20px}.pos-line p{margin:6px 0 8px;color:var(--muted);max-width:60ch}.pos-line a{font:12px/1.4 JetBrains,monospace;color:var(--muted)}.pos-line a:hover{color:var(--accent)}
+.pos-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.pos-people .button{margin-top:24px;display:inline-block}
+@media(max-width:900px){.pos-product-grid,.pos-two{grid-template-columns:1fr;gap:28px}.pos-modes-grid{grid-template-columns:1fr}.pos-modes-grid article,.pos-modes-grid article+article{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.topbar{flex-wrap:wrap;row-gap:10px}.topbar nav{flex-wrap:wrap;row-gap:8px}}

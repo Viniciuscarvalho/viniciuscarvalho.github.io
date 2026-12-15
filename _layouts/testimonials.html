@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% include locale-context.html %}
+{% assign items = site.data.testimonials.items %}
+<article class="prose max-w-none testimonials">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.intro }}</p>
+  {{ content }}
+  {% if items.size > 0 %}
+  <ul class="testimonial-list">
+    {% for item in items %}
+    <li>
+      <blockquote><p>{% if locale == 'en' %}{{ item.quote_en | default: item.quote_pt }}{% else %}{{ item.quote_pt | default: item.quote_en }}{% endif %}</p></blockquote>
+      <p class="testimonial-author"><strong>{{ item.name }}</strong>{% if item.role %}, {{ item.role }}{% endif %}{% if item.link %} <a href="{{ item.link }}" rel="noopener">↗</a>{% endif %}<br><span>{% if locale == 'en' %}{{ item.relation_en | default: item.relation_pt }}{% else %}{{ item.relation_pt | default: item.relation_en }}{% endif %}</span></p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="testimonial-empty">{{ page.empty }}</p>
+  {% endif %}
+  <p><a href="mailto:{{ site.email }}?subject={{ page.mail_subject | uri_escape }}">{{ page.invite_cta }} →</a></p>
+</article>
