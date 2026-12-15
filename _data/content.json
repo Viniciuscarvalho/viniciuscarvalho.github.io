@@ -2,18 +2,18 @@
   "name": "Vinicius Carvalho",
   "full_name": "Vinicius Carvalho Marques",
   "email": "me@viniciuscarvalho.dev",
-  "role": "Senior Software Engineer",
+  "role": "Senior Software Engineer | AI Engineer | Founder",
   "github": "https://github.com/Viniciuscarvalho",
   "linkedin": "https://www.linkedin.com/in/viniciuscarvalhomarques/",
   "x": "https://x.com/viniciusc70",
   "pt": {
     "lang": "pt-BR",
-    "title": "Engenharia de software que escala — e que se automatiza.",
-    "intro": "Senior Software Engineer com mais de 12 anos de experiência em arquitetura, plataforma e IA aplicada. Construo apps, backends e ferramentas para times entregarem melhor.",
+    "title": "Engenheiro de IA que entrega o produto inteiro.",
+    "intro": "Senior Software Engineer, AI Engineer e Founder. Mais de 12 anos construindo software. Hoje trabalho junto de quem tem o problema, organizo times e agentes numa fábrica de software e lanço produtos próprios, como o Apê em Dia.",
     "projects": "Projetos selecionados",
-    "expertise": "Da interface à infraestrutura.",
-    "about": "Software é construção contínua.",
-    "about_text": "Minha trajetória conecta engenharia mobile, arquitetura e ferramentas para desenvolvimento. Hoje, meu trabalho também explora agentes de IA e fluxos de entrega de software.",
+    "expertise": "Do problema do cliente à produção.",
+    "about": "Software é construção contínua, feita por gente.",
+    "about_text": "Comecei no mobile e cresci para arquitetura, plataforma e IA aplicada. Hoje levo um produto da conversa com o cliente até a loja, e ajudo times a trabalhar com agentes sem perder revisão, critério e responsabilidade.",
     "contact": "Vamos construir algo.",
     "save": "Salvar contato",
     "share": "Compartilhar",
@@ -37,18 +37,18 @@
     "archive": "Arquivo",
     "view_all": "Todos os repositórios",
     "skills": [
-      "Arquitetura & Design Systems",
-      "Plataforma & CI/CD",
       "IA aplicada & agentes",
-      "Backend & integrações",
-      "Liderança técnica & mentoria"
+      "Software Factory em times",
+      "Produto & contato com o cliente",
+      "Arquitetura mobile & Design Systems",
+      "Plataforma & CI/CD"
     ],
     "skill_text": [
+      "Modelo onde a regra não alcança; saída validada, revisada por gente e com custo sob controle.",
+      "Spec, agentes com limite, PRs pequenos e review em camadas: entrega repetível, com dono em cada etapa.",
+      "Começo na dor de quem usa e entrego cedo para aprender com o uso real.",
       "Interfaces consistentes começam em contratos, tokens e componentes reutilizáveis.",
-      "Entrega confiável exige diagnósticos, automação e ciclos de feedback curtos.",
-      "Agentes precisam de contexto, critérios de aceite e limites de execução.",
-      "Integrações exigem isolamento, idempotência e controle de dados.",
-      "Decisões claras e conhecimento compartilhado multiplicam a capacidade do time."
+      "Entrega confiável exige diagnósticos, automação e ciclos de feedback curtos."
     ],
     "pipeline": [
       "IDEIA",
@@ -89,7 +89,7 @@
     "navigation": "Navegação principal",
     "language": "Idioma",
     "open_menu": "Abrir menu",
-    "tagline": "iOS Engineer · Apps · Arquitetura · Produto",
+    "tagline": "AI Engineer · Forward Deployed · Software Factory · Founder",
     "articles": "Artigos",
     "blog_intro": "Artigos sobre iOS, arquitetura, carreira e aprendizado contínuo.",
     "search_posts": "Buscar artigos…",
@@ -119,16 +119,18 @@
     "specialties": "Arquitetura mobile<br>Engenharia de IA · Experiência do desenvolvedor",
     "building": "CONSTRUINDO COM PROPÓSITO",
     "category_ai": "IA/Agentes",
-    "footer_credit": "Feito com espírito Swift"
+    "footer_credit": "Feito com espírito Swift",
+    "testimonials_nav": "Depoimentos",
+    "testimonials_url": "/depoimentos/"
   },
   "en": {
     "lang": "en-US",
-    "title": "Software engineering that scales, and automates itself.",
-    "intro": "Senior Software Engineer with over 12 years of experience across architecture, platform and applied AI. I build apps, backends and tooling that help teams ship better.",
+    "title": "AI engineer who ships the whole product.",
+    "intro": "Senior Software Engineer, AI Engineer and Founder. Over 12 years building software. Today I work alongside the people who have the problem, run teams and agents as a software factory, and launch my own products, like Apê em Dia.",
     "projects": "Selected work",
-    "expertise": "From interface to infrastructure.",
-    "about": "Software is continuous craftsmanship.",
-    "about_text": "My background connects mobile engineering, architecture and developer tooling. My work also explores AI agents and software delivery workflows.",
+    "expertise": "From the customer’s problem to production.",
+    "about": "Software is continuous craftsmanship, done by people.",
+    "about_text": "I started in mobile and grew into architecture, platform and applied AI. Today I take a product from the first customer conversation to the store, and help teams work with agents without losing review, judgment and accountability.",
     "contact": "Let’s build something.",
     "save": "Save contact",
     "share": "Share",
@@ -152,18 +154,18 @@
     "archive": "Archive",
     "view_all": "All repositories",
     "skills": [
-      "Architecture & Design Systems",
-      "Platform & CI/CD",
       "Applied AI & agents",
-      "Backend & integrations",
-      "Technical leadership & mentoring"
+      "Software Factory with teams",
+      "Product & customer contact",
+      "Mobile architecture & Design Systems",
+      "Platform & CI/CD"
     ],
     "skill_text": [
+      "A model where rules can’t reach; validated output, human-reviewed and cost-controlled.",
+      "Specs, agents with limits, small PRs and layered review: repeatable delivery with an owner at every stage.",
+      "I start from the user’s pain and ship early to learn from real usage.",
       "Consistent interfaces start with contracts, tokens and reusable components.",
-      "Reliable delivery requires diagnostics, automation and short feedback loops.",
-      "Agents need context, acceptance criteria and execution boundaries.",
-      "Integrations require isolation, idempotency and control over data.",
-      "Clear decisions and shared knowledge multiply team capacity."
+      "Reliable delivery requires diagnostics, automation and short feedback loops."
     ],
     "pipeline": [
       "IDEA",
@@ -204,7 +206,7 @@
     "navigation": "Main navigation",
     "language": "Language",
     "open_menu": "Open menu",
-    "tagline": "iOS Engineer · Apps · Architecture · Product",
+    "tagline": "AI Engineer · Forward Deployed · Software Factory · Founder",
     "articles": "Articles",
     "blog_intro": "Articles about iOS, architecture, careers, and continuous learning.",
     "search_posts": "Search articles…",
@@ -234,18 +236,20 @@
     "specialties": "Mobile Architecture<br>AI Engineering · Developer Experience",
     "building": "BUILDING WITH INTENT",
     "category_ai": "AI/Agents",
-    "footer_credit": "Crafted with Swift spirit"
+    "footer_credit": "Crafted with Swift spirit",
+    "testimonials_nav": "Testimonials",
+    "testimonials_url": "/en/testimonials/"
   },
   "claims": [
     {
       "id": "role",
       "text": {
-        "pt": "Senior Software Engineer",
-        "en": "Senior Software Engineer"
+        "pt": "Senior Software Engineer | AI Engineer | Founder",
+        "en": "Senior Software Engineer | AI Engineer | Founder"
       },
       "confirmed": true,
       "attribution": "Cargo informado pelo proprietário",
-      "source": "Confirmação de Vinicius nesta conversa em 28/10/2026",
+      "source": "Título definido por Vinicius em 14/12/2026",
       "publicationAllowed": true
     },
     {

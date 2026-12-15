@@ -1,0 +1,165 @@
+{
+  "app_store": "https://apps.apple.com/br/app/id6831766107",
+  "pt": {
+    "product": {
+      "eyebrow": "PRODUTO PRÓPRIO",
+      "title": "Apê em Dia: do problema à App Store.",
+      "text": "Quem compra ou reforma um apartamento perde contrato, boleto e orçamento no meio de dez conversas. O Apê em Dia reúne tudo isso: você manda um documento, a IA organiza e você confere antes de salvar. Foi construído de ponta a ponta por mim e por dois colegas, da arquitetura ao app.",
+      "app": "Ver na App Store",
+      "case": "Conhecer o app",
+      "note": "iOS e Android, com backend próprio."
+    },
+    "modes": {
+      "eyebrow": "COMO EU TRABALHO",
+      "title": "Três jeitos de resolver o mesmo problema.",
+      "items": [
+        {
+          "name": "Forward Deployed",
+          "lead": "Começo no problema de quem usa.",
+          "points": [
+            "Converso com quem tem a dor antes de desenhar qualquer tela.",
+            "Entrego cedo um fluxo que funciona e ajusto com o uso real.",
+            "Transformo feedback em decisão de produto, não em lista de pedidos."
+          ]
+        },
+        {
+          "name": "AI Engineering",
+          "lead": "IA com critério de engenharia.",
+          "points": [
+            "Regra e dado local primeiro; o modelo entra onde a regra não alcança.",
+            "Saída estruturada, validação e revisão humana antes de qualquer registro.",
+            "Custo, avaliação e observabilidade pensados desde o primeiro dia."
+          ]
+        },
+        {
+          "name": "Software Factory",
+          "lead": "Time e agentes em uma linha de produção.",
+          "points": [
+            "A intenção vira spec com critério de aceite antes do código.",
+            "Cada agente recebe contexto, escopo e limite.",
+            "Quem decide e quem responde pelo resultado continua sendo gente."
+          ]
+        }
+      ]
+    },
+    "factory": {
+      "eyebrow": "SOFTWARE FACTORY",
+      "title": "Como aplico em times e no meu dia a dia.",
+      "intro": "Fábrica de software não é gerar mais código. É tornar a entrega repetível: cada etapa com entrada clara, saída verificável e alguém responsável.",
+      "steps_label": "A linha de produção",
+      "steps": [
+        {"n": "01", "name": "Spec antes de código", "text": "A ideia vira PRD e plano executável, com critério de aceite.", "project": "feature-marker"},
+        {"n": "02", "name": "Agentes com limite", "text": "Contexto escrito, escopo pequeno, o que o agente não pode tocar.", "project": "monozukuri"},
+        {"n": "03", "name": "PRs que dá para revisar", "text": "Mudanças pequenas, que uma pessoa lê em minutos.", "project": "monozukuri"},
+        {"n": "04", "name": "CI que diagnostica", "text": "A falha explica a causa antes de rodar de novo.", "project": "ci-guard"},
+        {"n": "05", "name": "Review em camadas", "text": "Contexto primeiro, regras do projeto depois, detalhe por último.", "project": "swift-code-reviewer-skill"}
+      ],
+      "teams": {
+        "label": "Em times",
+        "points": [
+          "Padronizo o formato de spec e de PR, para que humano e agente leiam a mesma coisa.",
+          "Transformo as regras do time em arquivos de contexto que os agentes seguem.",
+          "Defino o que o agente pode e o que não pode alterar.",
+          "Meço fluxo (da ideia ao PR aprovado), não volume de código gerado."
+        ]
+      },
+      "daily": {
+        "label": "No meu dia a dia",
+        "points": [
+          "Escrevo a spec antes de abrir o agente.",
+          "Uma tarefa pequena por agente, cada uma em um PR.",
+          "Reviso tudo o que entra, inclusive o que eu mesmo pedi.",
+          "Registro decisões em documentos do projeto, para a próxima sessão não começar do zero."
+        ]
+      },
+      "project_link": "Ver projeto"
+    },
+    "people": {
+      "eyebrow": "PESSOAS",
+      "title": "Mentoria e comunidade.",
+      "text": "Organizo o CocoaHeads Brasil e mentoro engenheiros na adoção de desenvolvimento com agentes. Código a máquina escreve; conversa com o cliente, gosto e responsabilidade pelo resultado continuam sendo trabalho de gente.",
+      "cta": "Ler depoimentos"
+    }
+  },
+  "en": {
+    "product": {
+      "eyebrow": "OWN PRODUCT",
+      "title": "Apê em Dia: from the problem to the App Store.",
+      "text": "People buying or renovating an apartment lose contracts, bills and quotes across ten conversations. Apê em Dia keeps them together: you send a document, AI organizes it and you review before anything is saved. I built it end to end with two colleagues, from architecture to the app.",
+      "app": "See it on the App Store",
+      "case": "Meet the app",
+      "note": "iOS and Android, with its own backend."
+    },
+    "modes": {
+      "eyebrow": "HOW I WORK",
+      "title": "Three ways to attack the same problem.",
+      "items": [
+        {
+          "name": "Forward Deployed",
+          "lead": "I start with the user’s problem.",
+          "points": [
+            "I talk to the people who have the pain before drawing a single screen.",
+            "I ship a working flow early and adjust with real usage.",
+            "I turn feedback into product decisions, not a list of requests."
+          ]
+        },
+        {
+          "name": "AI Engineering",
+          "lead": "AI with engineering discipline.",
+          "points": [
+            "Rules and local data first; the model handles what rules can’t reach.",
+            "Structured output, validation and human review before anything is recorded.",
+            "Cost, evaluation and observability designed from day one."
+          ]
+        },
+        {
+          "name": "Software Factory",
+          "lead": "Team and agents on one production line.",
+          "points": [
+            "Intent becomes a spec with acceptance criteria before code.",
+            "Every agent gets context, scope and limits.",
+            "People still decide and answer for the result."
+          ]
+        }
+      ]
+    },
+    "factory": {
+      "eyebrow": "SOFTWARE FACTORY",
+      "title": "How I apply it with teams and in my daily work.",
+      "intro": "A software factory is not about generating more code. It is about making delivery repeatable: every stage has a clear input, a verifiable output and an owner.",
+      "steps_label": "The production line",
+      "steps": [
+        {"n": "01", "name": "Spec before code", "text": "The idea becomes a PRD and an executable plan with acceptance criteria.", "project": "feature-marker"},
+        {"n": "02", "name": "Agents with limits", "text": "Written context, small scope, and what the agent must not touch.", "project": "monozukuri"},
+        {"n": "03", "name": "PRs you can review", "text": "Small changes a person reads in minutes.", "project": "monozukuri"},
+        {"n": "04", "name": "CI that diagnoses", "text": "The failure explains its cause before anything runs again.", "project": "ci-guard"},
+        {"n": "05", "name": "Layered review", "text": "Context first, project rules second, detail last.", "project": "swift-code-reviewer-skill"}
+      ],
+      "teams": {
+        "label": "With teams",
+        "points": [
+          "I standardize the spec and PR format so humans and agents read the same thing.",
+          "I turn team rules into context files agents follow.",
+          "I define what an agent may and may not change.",
+          "I measure flow (idea to approved PR), not volume of generated code."
+        ]
+      },
+      "daily": {
+        "label": "In my daily work",
+        "points": [
+          "I write the spec before opening the agent.",
+          "One small task per agent, each in its own PR.",
+          "I review everything that lands, including what I asked for myself.",
+          "I keep decisions in project documents so the next session doesn’t start from zero."
+        ]
+      },
+      "project_link": "View project"
+    },
+    "people": {
+      "eyebrow": "PEOPLE",
+      "title": "Mentoring and community.",
+      "text": "I organize CocoaHeads Brasil and mentor engineers adopting agent-assisted development. Machines write code; talking to customers, taste and owning the outcome remain human work.",
+      "cta": "Read testimonials"
+    }
+  }
+}

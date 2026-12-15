@@ -1,5 +1,5 @@
 const {test,expect}=require('@playwright/test');
-for(const [pt,en,title] of [['/','/en/','Software engineering'],['/card/','/en/card/','Vinicius Carvalho'],['/apps/','/en/apps/','Apps'],['/sobre/','/en/about/',''],['/blog/','/en/blog/','Blog'],['/apps/gastandoya/','/en/apps/gastandoya/','GastandoYa'],['/projetos/saveplace/','/en/projects/saveplace/','SavePlace']]){
+for(const [pt,en,title] of [['/','/en/','AI engineer'],['/card/','/en/card/','Vinicius Carvalho'],['/apps/','/en/apps/','Apps'],['/sobre/','/en/about/',''],['/blog/','/en/blog/','Blog'],['/apps/gastandoya/','/en/apps/gastandoya/','GastandoYa'],['/projetos/saveplace/','/en/projects/saveplace/','SavePlace']]){
  test(`language switch preserves the page without JavaScript: ${pt}`,async({browser})=>{
   const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const page=await context.newPage();await page.goto('http://127.0.0.1:4182'+pt);
   const switcher=page.getByRole('group',{name:'Idioma',exact:true});await expect(switcher.getByRole('link',{name:'PT-BR',exact:true})).toHaveAttribute('aria-current','page');

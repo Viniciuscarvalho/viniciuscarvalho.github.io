@@ -1,0 +1,47 @@
+{% assign p = site.data.positioning[page.lang] %}{% assign apps_base = t.apps_url %}
+<section class="section pos-product" id="product">
+  <p class="eyebrow">{{ p.product.eyebrow }}</p>
+  <div class="pos-product-grid">
+    <div>
+      <h2>{{ p.product.title }}</h2>
+      <p class="pos-lead">{{ p.product.text }}</p>
+      <p class="pos-note">{{ p.product.note }}</p>
+    </div>
+    <div class="pos-actions">
+      <a class="button" href="{{ site.data.positioning.app_store }}" rel="noopener">{{ p.product.app }} ↗</a>
+      <a class="pos-link" href="{{ apps_base | append: 'apeemdia/' | relative_url }}">{{ p.product.case }} →</a>
+    </div>
+  </div>
+</section>
+<section class="section pos-modes" id="modes">
+  <p class="eyebrow">{{ p.modes.eyebrow }}</p>
+  <h2>{{ p.modes.title }}</h2>
+  <div class="pos-modes-grid">
+    {% for m in p.modes.items %}
+    <article>
+      <span class="pos-index" aria-hidden="true">0{{ forloop.index }}</span>
+      <h3>{{ m.name }}</h3>
+      <p class="pos-mode-lead">{{ m.lead }}</p>
+      <ul>{% for point in m.points %}<li>{{ point }}</li>{% endfor %}</ul>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section pos-factory" id="factory">
+  <p class="eyebrow">{{ p.factory.eyebrow }}</p>
+  <h2>{{ p.factory.title }}</h2>
+  <p class="pos-lead">{{ p.factory.intro }}</p>
+  <h3 class="pos-sub">{{ p.factory.steps_label }}</h3>
+  <ol class="pos-line">
+    {% for s in p.factory.steps %}
+    <li>
+      <span class="pos-index" aria-hidden="true">{{ s.n }}</span>
+      <div><strong>{{ s.name }}</strong><p>{{ s.text }}</p>{% if page.lang == 'en' %}{% assign proj_base = '/en/projects/' %}{% else %}{% assign proj_base = '/projetos/' %}{% endif %}<a href="{{ proj_base | append: s.project | append: '/' | relative_url }}">{{ s.project }} ↗</a></div>
+    </li>
+    {% endfor %}
+  </ol>
+  <div class="pos-two">
+    <div><h3 class="pos-sub">{{ p.factory.teams.label }}</h3><ul>{% for point in p.factory.teams.points %}<li>{{ point }}</li>{% endfor %}</ul></div>
+    <div><h3 class="pos-sub">{{ p.factory.daily.label }}</h3><ul>{% for point in p.factory.daily.points %}<li>{{ point }}</li>{% endfor %}</ul></div>
+  </div>
+</section>
